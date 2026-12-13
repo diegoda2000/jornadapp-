@@ -1,0 +1,6 @@
+{
+  "name": "Jornadapp",
+  "description": "Control de horas trabajadas y cálculo estimado de nómina en España.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
